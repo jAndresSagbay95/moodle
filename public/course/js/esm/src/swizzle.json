@@ -1,0 +1,22 @@
+{
+  "ActivityDate": {
+    "eject": "risky",
+    "wrap": "risky"
+  },
+  "ActivityDates": {
+    "eject": "risky",
+    "wrap": "risky"
+  },
+  "ActivityIcon": {
+    "eject": "risky",
+    "wrap": "safe"
+  },
+  "local/cm/GroupModeDropdown": {
+    "eject": "risky",
+    "wrap": "risky"
+  },
+  "local/cm/VisibilityDropdown": {
+    "eject": "risky",
+    "wrap": "risky"
+  }
+}
